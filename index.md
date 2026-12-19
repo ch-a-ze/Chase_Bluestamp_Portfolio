@@ -11,7 +11,7 @@ This is a drawing robot that uses a gyroscope to steer itself as it moves, so it
 
 
 
-<img width="4032" height="2268" alt="PXL_20260727_180837554" src="https://github.com/user-attachments/assets/2eea6032-76db-47a8-98b1-a32d540f343a" />
+<img width="4032" height="2268" alt="PXL_20260727_180837554" src="PXL_20260727_180837554.jpg" />
 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/nYo9nm-tgcQ?si=s9MbvaP6EpOtylKF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -267,7 +267,7 @@ Finally, the outputted g-code can be pasted directly into the dashboard for the 
 If you want to view the G-code yourself, you can use this website: [ncviewer.com](https://ncviewer.com/), paste it into the field on the left, and click plot.
 This is what the dashboard I am using to control the robot looks like:
 
-<img width="2560" height="1559" alt="DashboardScreenshot_new" src="https://github.com/user-attachments/assets/394b82d3-b474-4be3-a02a-327e2863faa3" />
+<img width="2560" height="1559" alt="DashboardScreenshot_new" src="DashboardScreenshot_new.png" />
 
 The status bar at the top shows you what's happening (driving, turning, drawing, etc.). The Drive panel gives you manual control, so you can use it like any remote-control vehicle — forward, backward, turn both directions, and a Stop. The Pen & Plot panel toggles the servo (lifts/lowers the pen), draws a single test square, changes the movement speed, resets the distance, and zeroes the heading. Below that, the G‑Code panel is where the drawing actually happens: paste in your g-code and hit Reset origin to set the start point, then Run Custom G‑Code. The bottom bar is telemetry — distance, heading, speed, each encoder's count, and the gyro calibration (S, G, M). When the calibration reads all 3s and lights up green, it's ready to run; you calibrate it by moving the robot around in the air so the gyro can figure out where it is. This website changed quite a bit from the previous version, with new colors and buttons for g-code.
 
@@ -1173,7 +1173,7 @@ The key topics I covered were coding with Arduino and Adafruit components such a
 
 My second milestone was a fully functional, wired robot that had all the major components in place, such as the pencil lift, the breadboards, and the DC Motors. This was a big change from the first milestone where I just had a breadboard with a bunch of wires providing connection, but there was no actual robot that could function. Now, the website my Arduino shares allows me to send it commands to move forward/backward, turn both directions, lift/lower the pencil using the servo motor, and track distance traveled using the encoders. Here is what my website looks like at the second milestone:
 
-<img width="1607" height="955" alt="Jul9WebsiteScreenshot" src="https://github.com/user-attachments/assets/1d7734d2-22f8-4c6d-a9e3-1614f38cefad" />
+<img width="1607" height="955" alt="Jul9WebsiteScreenshot" src="Jul9WebsiteScreenshot.png" />
 
 Here is my code at the second milestone:
 ## Code at Milestone II
